@@ -24,6 +24,7 @@ class MainActivity : AppCompatActivity() {
 
         //sekarang kita bisa akses ui element di code bloc:
         with(receiver = binding){
+            
             // akses ui by id
             tvNumber.text = counter.toString()
 
